@@ -9,5 +9,5 @@
 <p><strong>Thanks</strong></p>
 <ul>
 <li>Sponsors</li>
-<li><a href="Our-contributors">Contributors</a></li>
+<li><a href="Contributors">Contributors</a></li>
 </ul>
