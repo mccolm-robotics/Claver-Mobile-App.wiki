@@ -1,5 +1,5 @@
 Welcome to the Claver Mobile wiki!
-
+![](/blob/master/docs/img/about-icon.png)
 <table role="table">
 <thead>
 <tr>
