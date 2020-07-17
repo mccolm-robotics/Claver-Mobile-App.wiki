@@ -2,7 +2,7 @@
 <p><strong>Introduction</strong></p>
 <ul>
 <li><a href="Overview">Overview</a></li>
-<li><a href="wiki/Project-Roadmap">Roadmap</a></li>
+<li><a href="Project-Roadmap">Roadmap</a></li>
 </ul>
 <p><strong>Thanks</strong></p>
 <ul>
