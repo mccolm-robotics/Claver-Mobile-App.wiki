@@ -10,7 +10,7 @@ Welcome to the Claver Mobile wiki!
 </thead>
 <tbody>
 <tr>
-<td><img src="https://github.com/Claver-Mobile-App/blob/master/docs/img/about-icon.png"></td>
+<td><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/about-icon.png"></td>
 <td><img src="/snowplow/snowplow/wiki/images/users.png"></td>
 <td><img src="/snowplow/snowplow/wiki/images/tools.png"></td>
 <td><img src="/snowplow/snowplow/wiki/images/database.png"></td>
