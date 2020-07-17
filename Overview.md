@@ -8,7 +8,7 @@
 
 <h3>More information</h3>
 
-<p>This wiki is the main source of documentation for <strong>developers</strong> working with (or contributing to) the Snowplow project. Sections include:</p>
+<p>This wiki is the main source of documentation for <strong>developers</strong> working with (or contributing to) the Claver project. Sections include:</p>
 <ul>
 <li>
 <a class="internal present" href="wiki/Feature-Guide">Feature Guide</a>(this section) - introducing Claver Mobile, why we built it and what it does</li>
