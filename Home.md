@@ -17,7 +17,7 @@ Welcome to the Claver Mobile wiki!
 </tr>
 <tr>
 <td><a href="wiki/Feature-Guide">Feature Guide</a></td>
-<td><a href="wiki/Settings">Configuration</a></td>
+<td><a href="wiki/Settings">Configuration Options</a></td>
 <td><a href="wiki/Customization">Hacking the app</a></td>
 <td><a href="wiki/Technical-Documentation">Technical Documentation</a></td>
 </tr>
