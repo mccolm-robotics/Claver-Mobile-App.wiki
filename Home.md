@@ -11,9 +11,9 @@ Welcome to the Claver Mobile wiki!
 <tbody>
 <tr>
 <td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/about-icon.png"></td>
-<td><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/settings-icon.png"></td>
-<td><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/setup-icon.png"></td>
-<td><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/storage-icon.png"></td>
+<td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/settings-icon.png"></td>
+<td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/setup-icon.png"></td>
+<td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/storage-icon.png"></td>
 </tr>
 <tr>
 <td><a href="wiki/Feature-Guide">Feature Guide</a></td>
