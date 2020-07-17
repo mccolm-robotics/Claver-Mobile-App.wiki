@@ -4,7 +4,7 @@ Welcome to the Claver Mobile wiki!
 <tr>
 <th>About Claver Mobile</th>
 <th>Settings</th>
-<th>Setup Guide</th>
+<th>Customization</th>
 <th>Technical Documentation</th>
 </tr>
 </thead>
