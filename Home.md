@@ -16,7 +16,7 @@ Welcome to the Claver Mobile wiki!
 <td><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/storage-icon.png"></td>
 </tr>
 <tr>
-<td><a href="wiki/Snowplow-overview">Feature Guide</a></td>
+<td><a href="wiki/Feature-Guide">Feature Guide</a></td>
 <td><a href="wiki/Snowplow-project-and-community">Configuration and Settings</a></td>
 <td><a href="wiki/Setting-up-Snowplow">Hacking the app</a></td>
 <td><a href="wiki/Technical-Documentation">Technical Documentation</a></td>
