@@ -3,7 +3,7 @@ Welcome to the Claver Mobile wiki!
 <thead>
 <tr>
 <th>About Claver Mobile</th>
-<th>Project &amp; Community</th>
+<th>Settings</th>
 <th>Setup Guide</th>
 <th>Technical Documentation</th>
 </tr>
