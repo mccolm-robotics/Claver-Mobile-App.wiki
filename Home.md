@@ -17,16 +17,16 @@ Welcome to the Claver Mobile wiki!
 <td><img src="/snowplow/snowplow/wiki/images/database.png"></td>
 </tr>
 <tr>
-<td><a href="wiki/Snowplow-overview">About Snowplow</a></td>
-<td><a href="wiki/Snowplow-project-and-community">Project &amp; Community</a></td>
-<td><a href="wiki/Setting-up-Snowplow">Setup Guide</a></td>
+<td><a href="wiki/Snowplow-overview">Features of Claver Mobile</a></td>
+<td><a href="wiki/Snowplow-project-and-community">Configuration and settings</a></td>
+<td><a href="wiki/Setting-up-Snowplow">Hacking the app</a></td>
 <td><a href="wiki/Snowplow-technical-documentation">Technical Documentation</a></td>
 </tr>
 <tr>
-<td>Features of Claver Mobile</td>
-<td>Configuration and settings</td>
-<td>Customizing/hacking the app</td>
-<td>Detailed technical documentation</td>
+<td>Basic information about how to use the features of the mobile app.</td>
+<td>Details about how to configure the mobile app to control your local message board.</td>
+<td>Information about how to setup a development environment to modify the app.</td>
+<td>Detailed technical information about how the app connects to the Claver Network.</td>
 </tr>
 </tbody>
 </table>
