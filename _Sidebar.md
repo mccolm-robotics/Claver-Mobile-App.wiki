@@ -4,7 +4,7 @@
 <li><a href="Claver-Mobile-overview">Overview</a></li>
 <li><a class="internal present" href="/mccolm-robotics/Claver-Mobile-App/wiki/Technical-architecture">Technical architecture</a></li>
 <li><a class="internal present" href="/mccolm-robotics/Claver-Mobile-App/wiki/Developer-FAQ">Developer FAQ</a></li>
-<li><a href="Product-roadmap">Roadmap</a></li>
+<li><a href="wiki/Project-Roadmap">Roadmap</a></li>
 </ul>
 <p><strong>Thanks</strong></p>
 <ul>
