@@ -3,7 +3,7 @@ Welcome to the Claver Mobile wiki!
 <table role="table">
 <thead>
 <tr>
-<th>About Snowplow</th>
+<th>About Claver Mobile</th>
 <th>Project &amp; Community</th>
 <th>Setup Guide</th>
 <th>Technical Documentation</th>
@@ -23,10 +23,10 @@ Welcome to the Claver Mobile wiki!
 <td><a href="wiki/Snowplow-technical-documentation">Technical Documentation</a></td>
 </tr>
 <tr>
-<td>Introducing Snowplow - why we built it and what it does</td>
-<td>About the open-source project, our community and how to contribute</td>
-<td>A step-by-step guide to running Snowplow</td>
-<td>Detailed technical documentation on Snowplow and its six sub-systems</td>
+<td>Features of Claver Mobile</td>
+<td>Configuration and settings</td>
+<td>Customizing/hacking the app</td>
+<td>Detailed technical documentation</td>
 </tr>
 </tbody>
 </table>
