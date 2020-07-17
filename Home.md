@@ -22,9 +22,9 @@ Welcome to the Claver Mobile wiki!
 <td><a href="wiki/Technical-Documentation">Technical Documentation</a></td>
 </tr>
 <tr>
-<td>Basic information about how to use the features of the mobile app.</td>
-<td>Details about how to configure the mobile app to control your local message board.</td>
-<td>Information about how to setup a development environment to modify the app.</td>
+<td valign="top">Basic information about how to use the features of the mobile app.</td>
+<td valign="top">Details about how to configure the mobile app to control your local message board.</td>
+<td valign="top">Information about how to setup a development environment to modify the app.</td>
 <td valign="top">Detailed technical information about how the app connects to the Claver Network.</td>
 </tr>
 </tbody>
