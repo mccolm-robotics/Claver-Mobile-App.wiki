@@ -13,7 +13,7 @@
 <li>
 <a class="internal present" href="wiki/Feature-Guide">Feature Guide</a> - introducing Claver Mobile, why we built it and what it does</li>
 <li>
-<a class="internal present" href="wiki/Settings">Configuration Guide</a> - how to configure the Claver app to the Claver Network.</li>
+<a class="internal present" href="wiki/Settings">Configuration Guide</a> - how to connect the Claver app to the Claver Network.</li>
 <li>
 <a class="internal present" href="wiki/Development">Development Guide</a> - an overview of how to customize the Claver Mobile app</li>
 <li>
