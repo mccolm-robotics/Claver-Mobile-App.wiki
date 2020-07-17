@@ -11,13 +11,13 @@
 <p>This wiki is the main source of documentation for how to use the Claver Moble app. Sections include:</p>
 <ul>
 <li>
-<a class="internal present" href="wiki/Feature-Guide">Feature Guide</a> - introducing Claver Mobile, why we built it and what it does</li>
+<a class="internal present" href="Feature-Guide">Feature Guide</a> - introducing Claver Mobile, why we built it and what it does</li>
 <li>
-<a class="internal present" href="wiki/Settings">Configuration Guide</a> - how to connect the Claver app to the Claver Network.</li>
+<a class="internal present" href="Settings">Configuration Guide</a> - how to connect the Claver app to the Claver Network.</li>
 <li>
-<a class="internal present" href="wiki/Development">Development Guide</a> - an overview of how to customize the Claver Mobile app</li>
+<a class="internal present" href="Development">Development Guide</a> - an overview of how to customize the Claver Mobile app</li>
 <li>
-<a class="internal present" href="wiki/Technical-Documentation">Technical Documentation</a> - technical documentation on Claver Mobile</li>
+<a class="internal present" href="Technical-Documentation">Technical Documentation</a> - technical documentation on Claver Mobile</li>
 </ul>
 <h3>Additional support</h3>
 <ul>
