@@ -19,7 +19,7 @@ Welcome to the Claver Mobile wiki!
 <td><a href="wiki/Snowplow-overview">Feature Guide</a></td>
 <td><a href="wiki/Snowplow-project-and-community">Configuration and Settings</a></td>
 <td><a href="wiki/Setting-up-Snowplow">Hacking the app</a></td>
-<td><a href="wiki/Snowplow-technical-documentation">Technical Documentation</a></td>
+<td><a href="wiki/Technical-Documentation">Technical Documentation</a></td>
 </tr>
 <tr>
 <td>Basic information about how to use the features of the mobile app.</td>
