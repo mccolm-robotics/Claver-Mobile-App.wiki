@@ -1,7 +1,7 @@
 <strong>ABOUT CLAVER MOBILE</strong></p>
 <p><strong>Introduction</strong></p>
 <ul>
-<li><a href="Claver-Mobile-overview">Overview</a></li>
+<li><a href="Overview">Overview</a></li>
 <li><a href="wiki/Project-Roadmap">Roadmap</a></li>
 </ul>
 <p><strong>Thanks</strong></p>
