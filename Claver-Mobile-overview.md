@@ -1,31 +1,13 @@
-Open source event data collection platform. For data teams who want to manage the collection and warehousing of data across all their platforms and channels, in real-time.
-
-Snowplow is a complete, loosely coupled platform that lets you capture, store and analyse granular customer-level and event-level data:
-
-    Drill down to individual customers and events
-    Zoom out to compare behaviours between cohorts and over time
-    Join web analytics data with other data sets (e.g. CRM, media catalogue, product catalogue, offline data)
-    Segment your audience by behaviour
-    Develop recommendations and personalisations engines
-
-Snowplow has been technically designed to:
-
-    Give you access, ownership and control of your own web analytics data (no lock in)
-    Be loosely coupled and extensible, so that it is easy to add e.g. new trackers to capture data from new platforms (e.g. mobile, TV) and put the data to new uses
-
-More information
-
-For documentation geared towards business, product and analytics folk, please see the Snowplow website.
-
-This wiki is the main source of documentation for developers working with (or contributing to) the Snowplow project. Sections include:
-
-    About Snowplow(this section) - introducing Snowplow, why we built it and what it does
-    Project and Community - the open-source project, our community and how to contribute
-    Setup Guide - a step-by-step guide to setting up and running Snowplow
-    Technical Documentation - technical documentation on Snowplow and its five sub-systems
-
-Additional support / resources
-
-    Talk to us (and other community members) through various channels
-    There are many blog posts about Snowplow on the Snowplow Analytics blog
-    Snowplow Analytics Ltd (contact) provides consultancy services around Snowplow, including setup and business consultancy to use Snowplow data to drive customer understanding and growth in customer value and volume.
+<p>Open source event data collection platform. For data teams who want to manage the collection and warehousing of data across all their platforms and channels, in real-time.</p>
+<p>Snowplow is a complete, loosely coupled platform that lets you capture, store and analyse granular customer-level and event-level data:</p>
+<ul>
+<li>Drill down to individual customers and events</li>
+<li>Zoom out to compare behaviours between cohorts and over time</li>
+<li>Join web analytics data with other data sets (e.g. CRM, media catalogue, product catalogue, offline data)</li>
+<li>Segment your audience by behaviour</li>
+<li>Develop recommendations and personalisations engines</li>
+</ul>
+<p>Snowplow has been technically designed to:</p>
+<ul>
+<li>Give you access, ownership and control of your own web analytics data (no lock in)</li>
+<li>Be loosely coupled and extensible, so that it is easy to add e.g. new trackers to capture data from new platforms (e.g. mobile, TV) and put the data to new uses</li>
