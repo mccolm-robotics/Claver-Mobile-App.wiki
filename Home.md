@@ -1,5 +1,5 @@
 Welcome to the Claver Mobile wiki!
-![](/blob/master/docs/img/about-icon.png)
+[[https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/about-icon.png|alt=about]]
 <table role="table">
 <thead>
 <tr>
