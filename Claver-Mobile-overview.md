@@ -25,9 +25,7 @@
 <a class="internal present" href="/snowplow/snowplow/wiki/Setting-up-Snowplow">Setup Guide</a> - a step-by-step guide to setting up and running Snowplow</li>
 <li>
 <a class="internal present" href="/snowplow/snowplow/wiki/Snowplow-technical-documentation">Technical Documentation</a> - technical documentation on Snowplow and its five sub-systems</li>
-</a>Additional support / resources</h3>
-<ul>
-<li>
+
 <a class="internal present" href="/snowplow/snowplow/wiki/Talk-to-us">Talk to us</a> (and other community members) through various channels</li>
 <li>There are many blog posts about Snowplow on the <a href="https://snowplowanalytics.com/blog/" rel="nofollow">Snowplow Analytics blog</a>
 </li>
