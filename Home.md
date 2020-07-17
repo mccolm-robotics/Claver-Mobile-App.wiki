@@ -11,7 +11,7 @@ Welcome to the Claver Mobile wiki!
 </thead>
 <tbody>
 <tr>
-<td><img src="/mccolm-robotics/Claver-Mobile-App/docs/img/about-icon.png"></td>
+<td><img src="/mccolm-robotics/Claver-Mobile-App/wiki/docs/img/about-icon.png"></td>
 <td><img src="/snowplow/snowplow/wiki/images/users.png"></td>
 <td><img src="/snowplow/snowplow/wiki/images/tools.png"></td>
 <td><img src="/snowplow/snowplow/wiki/images/database.png"></td>
