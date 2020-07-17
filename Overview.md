@@ -22,7 +22,7 @@
 <h3>Additional support</h3>
 <ul>
 <li>
-<a class="internal present" href="wiki/Talk-to-us">Talk to us</a> (and other community members) through various channels</li>
+<a class="internal present" href="Talk-to-us">Talk to us</a> (and other community members) through various channels</li>
 <li>There are many blog posts about Snowplow on the <a href="https://snowplowanalytics.com/blog/" rel="nofollow">Snowplow Analytics blog</a>
 </li>
 <li>Snowplow Analytics Ltd (<a href="mailto:services@snowplowanalytics.com">contact</a>) provides consultancy services around Snowplow, including setup and business consultancy to use Snowplow data to drive customer understanding and growth in customer value and volume.</li>
